@@ -1,3 +1,2 @@
-streamlit
+python-fasthtml
 edge-tts
-asyncio
