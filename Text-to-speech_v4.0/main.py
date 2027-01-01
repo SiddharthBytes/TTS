@@ -5,6 +5,16 @@ import edge_tts
 from concurrent.futures import ThreadPoolExecutor
 import asyncio
 import base64
+
+
+BASE_DIR=Path(__file__).parent
+
+app, rt= fast_app(static_path=BASE_DIR,
+                  secret_key=os.getenv("SESSION_SECRET", "local-dev-only"),
+
+                )
+
+
 #lets group everything one by one
 #if we will use pandas it will be done in a instant but we cant use pandas it will make the app size too much when deploying
 
@@ -23,12 +33,6 @@ voice_shortname=[]
 
 voices=ThreadPoolExecutor().submit(asyncio.run,edge_tts.list_voices()).result()[:5]#i have taken help from claude to write this
 
-BASE_DIR=Path(__file__).parent
-
-app, rt= fast_app(static_path=BASE_DIR,
-                  secret_key=os.getenv("SESSION_SECRET", "local-dev-only"),
-
-                )
 
 
 for v in voices:
