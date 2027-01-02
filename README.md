@@ -51,6 +51,16 @@ but pyttsx3 provides only a single voice
  ^a  very simple  4 step up while priotizing speed 
 you can play or pause the audio and if you click on the three dots you will see options to download it
 
+## Ai usage
+ai has been used mainly in deployments and some ai has also been used in debugging <br>
+and i learnt fasthtml from a mixture of docs and ai like 2 months ago so i dont know if the code <br> 
+is looking like ai generated or not
+
+## Note
+the link that is given is from a different repo <a href='https://github.com/SiddharthBytes/TTS-V4->TTS(4.0)</a> though code is same <br>
+because of some root problem <a href='https://vercel.com'>vercel</a> refused to deploy it so i created a new repo and copy pasted exact code <br>
+and tried deploying and it worked
+
 
 ### ------------------------------------------------------The End----------------------------------------------------------------------
 
